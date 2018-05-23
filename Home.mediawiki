@@ -6,9 +6,8 @@ intel 5300 csi, and hydropon gloves made using Arduino. After transmitting the d
 
 Motivation
 Developed for better communication between ordinary people who are not learning sign language and hearing-impaired people It is not a perfect sentence, but it can communicate much better by translating a certain amount of words
-
+/Users/jeon-aleum/Desktop/스크린샷 2018-05-09 오후 5.12.32.png
 Installation environment
 1)Arduino motion—PYTHON ,ARDUINO
 2)WI-FI motion-Linux,MATLAB
-
 
