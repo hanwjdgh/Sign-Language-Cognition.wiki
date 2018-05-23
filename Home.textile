@@ -14,3 +14,6 @@ Installation environment
 1)Arduino motion—PYTHON ,ARDUINO
 2)WI-FI motion-Linux,MATLAB
 
+
+/Users/jeon-aleum/Desktop/스크린샷 2018-05-23 오후 5.22.49.png
+
