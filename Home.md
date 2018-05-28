@@ -25,14 +25,22 @@ Welcome to the Sign-Language-Cognition wiki!
 #include <SoftwareSerial.h>
 
   int bufferPosition;
+
   const int flexPin5= A4; 
+
   const int flexPin4 = A3;
+
   const int flexPin3 = A2;
+
   const int flexPin1 = A0;
+
   const int flexPin2 = A1;
 
+
 void setup(){
+
   Serial.begin(9600); 
+
 }
 void loop(){
   int flexVal1 = analogRead(flexPin1);
@@ -58,7 +66,7 @@ void loop(){
   
 }
 
-***
+
 
 
 #  5)result
