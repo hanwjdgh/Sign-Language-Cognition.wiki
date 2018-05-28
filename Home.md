@@ -46,7 +46,6 @@ void loop(){
   int flexVal3 = analogRead(flexPin3);
   int flexVal4 = analogRead(flexPin4);
   int flexVal5 = analogRead(flexPin5);
-
     int f1=500,f2=500,f3=500,f4=500,f5=500;
 
 
@@ -54,14 +53,19 @@ void loop(){
 
   Serial.print(flexVal1);
   Serial.print(",");
+
   Serial.print(flexVal2);
   Serial.print(",");
+
   Serial.print(flexVal3);
   Serial.print(",");
+
   Serial.print(flexVal4);
   Serial.print(",");
+
   Serial.print(flexVal5);
   Serial.print("\n");
+
 
   }    
   delay(1000);
