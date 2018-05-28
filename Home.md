@@ -3,25 +3,25 @@ Welcome to the Sign-Language-Cognition wiki!
 
 
 
-# ** 1)Motivation**
+#  1)Motivation
  Developed for better communication between ordinary people who are not learning sign language and hearing-impaired people It is not a perfect sentence, but it can communicate much better by translating a certain amount of words*
 
 
-**### 2)API description**
+# 2)API description
  intel 5300 csi, and hydropon gloves made using Arduino. After transmitting the data, the sign language is translated and the user is informed by voice
 
-### **3)installation Environment**
-## *Arduino motion
+# 3)installation Environment
+* ## Arduino motion
     —PYTHON 
     -ARDUINO
-## *WI-FI motion		
+* ## WI-FI motion		
     -Ubuntu 14.04.4
     -Matlab (install signal processing toolbox)
     -C
     -Python(version 3.6.5)
 
 
-**### 4)Example Code <Arduino>**
+# 4)Example Code <Arduino>
 #include <SoftwareSerial.h>
 
   int bufferPosition;
@@ -59,7 +59,7 @@ void loop(){
 }
 
 
-**### 5)result**
+#  5)result
 
 
 
