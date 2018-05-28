@@ -42,11 +42,16 @@ void setup(){
 void loop(){
 
   int flexVal1 = analogRead(flexPin1);
+
   int flexVal2 = analogRead(flexPin2);
+
   int flexVal3 = analogRead(flexPin3);
+
   int flexVal4 = analogRead(flexPin4);
+
   int flexVal5 = analogRead(flexPin5);
-    int f1=500,f2=500,f3=500,f4=500,f5=500;
+
+  int f1=500,f2=500,f3=500,f4=500,f5=500;
 
 
   if(abs(flexVal1-f1)>100 || abs(flexVal2-f2)>100 ||abs(flexVal3-f3)>100 || abs(flexVal4-f4)>100 || abs(flexVal5-f5)>100){
