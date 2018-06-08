@@ -10,14 +10,14 @@ intel 5300 nic (Linux 802.11n CSI Tool) has restrictions
 * High Throughput (802.11n) bitrates
 * Doesn't the CSI tool work for encrypted access points(WEP/WPA/WPA2/etc. networks)
 
-### Development Environment
+### 2.Development Environment
 
 * Ubuntu 14.04.4
 * Matlab (install signal processing toolbox)
 * Arduino
 * C, Python(version 3.6.5)
 
-### Additional installation(After step 5.Enable Logging and Test)
+### 3.Additional installation(After step 5.Enable Logging and Test)
 
 `sudo ifconfig wlan0 up & sudo ifconfig eth0 up`
 `sudo iwlist wlan0 scanning | grep ESSID`
@@ -30,15 +30,15 @@ intel 5300 nic (Linux 802.11n CSI Tool) has restrictions
 `sudo iwconfig wlan0 essid "AP"`
 `sudo dhclient wlan0`
 
-### Open socket using log_to_server.c
+### 4.Open socket using log_to_server.c
 
 `cd linux-80211n-csitool-supplementary/netlink`
 `sudo ./log_to_server <ip> <port>  (ip address can get ifconfig)`
 
-### Read socket using read_socket.m
+### 5.Read socket using read_socket.m
 `cd linux-80211n-csitool-supplementary/matlab matlab`
 `Run read_socket.m`
 
-### Reference Implementations
+### 6.Reference Implementations
 * https://github.com/dhalperi/linux-80211n-csitool-supplementary/issues/234
 * https://github.com/lubingxian/Realtime-processing-for-csitool
