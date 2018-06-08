@@ -2,12 +2,12 @@
 # Introduction
 ### 1.API description
 
-
+설명
 ***
 
 ### 2.Motivation
 Developed for better communication between ordinary people who are not learning sign language and hearing-impaired people It is not a perfect sentence, but it can communicate much better by translating a certain amount of words*
-
+수정해야함
 
 
 ***
